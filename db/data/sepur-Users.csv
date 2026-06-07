@@ -1,0 +1,5 @@
+ID,username,password,fullName,role,active
+11111111-1111-1111-1111-111111111111,planner,sepur123,Youssef Louzi,PLANIFICATEUR,true
+22222222-2222-2222-2222-222222222222,supervisor,sepur123,Sara Amrani,SUPERVISEUR,true
+33333333-3333-3333-3333-333333333333,planner2,sepur123,Amine Bennani,PLANIFICATEUR,true
+44444444-4444-4444-4444-444444444444,supervisor2,sepur123,Nadia El Fassi,SUPERVISEUR,true

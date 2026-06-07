@@ -1,0 +1,1076 @@
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:55:53.757319] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:55:53.845878] Updating process: "web" (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:09.223128] Uploading app package for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:09.419960] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:19.416138] Creating build for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:19.841154] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:19.887796] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:19.887880] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:20.821816] Security group rules were updated (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:20.932673] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.442260] Downloading app package... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.442272] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.551594] Downloaded build artifacts cache (217B) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.826423] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.979021] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:22.177236] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:22.177333] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:22.177391] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.265534] -----> Installing binaries (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.265937] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.266041] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.266095] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.266142] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.266274] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:30.673182] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:30.673211] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:30.673351] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.083525] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.083568] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086642] NODE_ENV=production (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086681] NODE_HOME=/tmp/contents3018686580/deps/0/node (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086719] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086856] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086966] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.087016] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.087070] -----> Building dependencies (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.087108] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.087153] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.770097] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.851619] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:32.361304] up to date in 422ms (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:32.361566] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:32.361646] run `npm fund` for details (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:33.589770] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.797979] Exit status 0 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.798028] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.798073] Uploading droplet... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.798190] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.831385] Uploaded build artifacts cache (226B) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:45.669193] Creating droplet for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:47.737433] Uploaded droplet (58.4M) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:47.758751] Uploading complete (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:48.595252] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:48.595293] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:48.651391] Staging complete for build 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:49.404900] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({:droplet_guid=>"62b8aea7-d2e8-4752-8473-5d063929f2ce"}) (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:49.928113] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:50.899888] Security group rules were updated (STDOUT, CELL)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:51.022916] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:51.215425] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:56.596098] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:56.796892] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.261467] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.261493] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430605] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430876] { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430890] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430896] { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430899] "name": "Sepur_tours_management-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430901] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430904] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430906] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430909] "schema": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430911] "database_id": "095b0e46-c7c0-4299-a9bb-609a43e856cc", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430916] "user": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1_ALPIHNIAAEHQUCLBURPIHUXHO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430919] "hdi_user": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1_ALPIHNIAAEHQUCLBURPIHUXHO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430921] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430923] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430925] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430927] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430929] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430930] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430934] } (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430936] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430938] } (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.894508] @sap/hdi-deploy, version 5.6.1 (mode default), server version 4.00.000.00.1778573239 (4.0.0.0), cloud version 2026.2.14, node version 24.13.0, HDI version 1016, container API version 1007 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.894687] Deployment started at 2026-06-01 14:56:57 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.894906] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.914342] No ignore file at /home/vcap/app/.hdiignore. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.914620] Collecting files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918210] Collecting files... ok (0s 3ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918223] 2 directories collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918226] 20 files collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918240] 0 reusable modules collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918246] Target service: Sepur_tours_management-db (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228107] Previous build with request ID 45 finished at 2026-05-31T00:28:10.982 with status Committed and message: Make succeeded (0 warnings): 20 files deployed (effective 20), 0 files undeployed (effective 0), 0 dependent files redeployed. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228200] Processing revoke files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228322] Processing revoke files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228480] Processing grants files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228570] Processing grants files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.230865] Preprocessing files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.231087] Preprocessing files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.231194] Connecting to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.363371] Connecting to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 132ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.363407] Locking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.698154] Locking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 335ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.698176] Synchronizing files with the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.381562] Deleting files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.612227] Deleting files... ok (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.612265] Writing files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.612489] Writing 2 items (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.918908] Writing files... ok (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.918936] Synchronizing files with the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (1s 221ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.919322] added files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.919339] modified files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920097] deleted files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920117] 0 modified or added files are scheduled for deploy based on delta detection (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920124] 0 deleted files are scheduled for undeploy based on delta detection (filtered by undeploy allowlist) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920131] 0 files are scheduled for deploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920134] 0 files are scheduled for undeploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920139] Deploying to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.541591] Polling messages for request id: 54 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.590788] Starting make in the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1" with 0 files to deploy, 0 files to undeploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.590817] Disabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.590823] Disabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 29ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.591115] Migrating libraries... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:02.604023] Migrating libraries... ok (2s 269ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:02.604054] Making... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346299] Preparing... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346328] Preparing... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346336] Preparing the make transaction... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346339] Preparing the make transaction... ok (0s 586ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346341] Calculating dependencies... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346344] Expanding... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346350] Expanding... ok (0s 33ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346352] Precompiling... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346354] Precompiling... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346360] Merging... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346361] Merging... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346364] Calculating dependencies... ok (0s 33ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346367] No make necessary (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346369] Making... ok (0s 800ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346371] Enabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346375] Enabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 22ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346380] Starting make in the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1" with 0 files to deploy, 0 files to undeploy... ok (3s 134ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346385] Deploying to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (3s 423ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346388] No default-access-role handling needed; global role "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1::access_role" will not be adapted (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346391] Unlocking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346394] Unlocking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 2ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346397] Deployment to container SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1 done [Deployment ID: none]. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346415] Deployment ended at 2026-06-01 14:57:03 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346873] (6s 45ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360300] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360330] npm notice New minor version of npm available! 11.6.2 -> 11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360334] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360336] npm notice To update run: npm install -g npm@11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360339] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.434708] Exit status 0 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.656413] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.656445] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:06.504226] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:00:54.620483] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:00:54.716992] Updating process: "web" (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:02.106912] Uploading app package for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:02.294546] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:12.092666] Creating build for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:12.548854] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:12.597872] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:12.597954] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:13.374696] Security group rules were updated (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:13.681686] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.150216] Downloading app package... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.150500] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.272440] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.652071] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.787753] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.893355] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.893478] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.893543] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287434] -----> Installing binaries (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287655] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287720] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287767] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287812] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 06 01 15:01:21.883#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7368#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.288167] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:21.990434] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:21.990460] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:21.990674] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.408220] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.408252] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410427] NODE_ENV=production (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410458] NODE_HOME=/tmp/contents3027248653/deps/0/node (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410874] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410892] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410895] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410900] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410903] -----> Building dependencies (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410909] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410966] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.003315] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.078401] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.578651] up to date in 408ms (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.579128] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.579266] run `npm fund` for details (STDOUT, STG)#
+#2026 06 01 15:01:31.929#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6596#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:24.326476] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.485425] Exit status 0 (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.485484] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.485527] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.485568] Uploading droplet... (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.520425] Uploaded build artifacts cache (226B) (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:34.154131] Creating droplet for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:36.219888] Uploaded droplet (58.4M) (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:36.243443] Uploading complete (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:36.897732] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:36.897772] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:37.031274] Staging complete for build 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, API)#
+#2026 06 01 15:01:41.990#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-6598#
+[PollStageAppStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:39.840464] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:55:53.757319] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:55:53.845878] Updating process: "web" (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:09.223128] Uploading app package for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:09.419960] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:19.416138] Creating build for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:19.841154] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:19.887796] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:19.887880] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:20.821816] Security group rules were updated (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:20.932673] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.442260] Downloading app package... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.442272] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.551594] Downloaded build artifacts cache (217B) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.826423] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:21.979021] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:22.177236] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:22.177333] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:22.177391] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.265534] -----> Installing binaries (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.265937] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.266041] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.266095] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.266142] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:27.266274] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:30.673182] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:30.673211] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:30.673351] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.083525] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.083568] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086642] NODE_ENV=production (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086681] NODE_HOME=/tmp/contents3018686580/deps/0/node (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086719] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086856] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.086966] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.087016] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.087070] -----> Building dependencies (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.087108] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.087153] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.770097] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:31.851619] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:32.361304] up to date in 422ms (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:32.361566] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:32.361646] run `npm fund` for details (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:33.589770] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.797979] Exit status 0 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.798028] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.798073] Uploading droplet... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.798190] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:44.831385] Uploaded build artifacts cache (226B) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:45.669193] Creating droplet for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:47.737433] Uploaded droplet (58.4M) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:47.758751] Uploading complete (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:48.595252] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:48.595293] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:48.651391] Staging complete for build 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:49.404900] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({:droplet_guid=>"62b8aea7-d2e8-4752-8473-5d063929f2ce"}) (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:49.928113] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 creating container for instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:50.899888] Security group rules were updated (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:51.022916] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully created container for instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:51.215425] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 68f673aa-2908-419c-8a4c-511affa77400 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:56.596098] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:56.796892] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.261467] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.261493] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430605] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430876] { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430890] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430896] { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430899] "name": "Sepur_tours_management-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430901] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430904] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430906] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430909] "schema": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430911] "database_id": "095b0e46-c7c0-4299-a9bb-609a43e856cc", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430916] "user": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1_ALPIHNIAAEHQUCLBURPIHUXHO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430919] "hdi_user": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1_ALPIHNIAAEHQUCLBURPIHUXHO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430921] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430923] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430925] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430927] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430929] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430930] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430934] } (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430936] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.430938] } (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.894508] @sap/hdi-deploy, version 5.6.1 (mode default), server version 4.00.000.00.1778573239 (4.0.0.0), cloud version 2026.2.14, node version 24.13.0, HDI version 1016, container API version 1007 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.894687] Deployment started at 2026-06-01 14:56:57 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.894906] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.914342] No ignore file at /home/vcap/app/.hdiignore. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.914620] Collecting files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918210] Collecting files... ok (0s 3ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918223] 2 directories collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918226] 20 files collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918240] 0 reusable modules collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:57.918246] Target service: Sepur_tours_management-db (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228107] Previous build with request ID 45 finished at 2026-05-31T00:28:10.982 with status Committed and message: Make succeeded (0 warnings): 20 files deployed (effective 20), 0 files undeployed (effective 0), 0 dependent files redeployed. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228200] Processing revoke files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228322] Processing revoke files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228480] Processing grants files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.228570] Processing grants files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.230865] Preprocessing files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.231087] Preprocessing files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.231194] Connecting to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.363371] Connecting to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 132ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.363407] Locking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.698154] Locking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 335ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:58.698176] Synchronizing files with the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.381562] Deleting files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.612227] Deleting files... ok (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.612265] Writing files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.612489] Writing 2 items (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.918908] Writing files... ok (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.918936] Synchronizing files with the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (1s 221ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.919322] added files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.919339] modified files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920097] deleted files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920117] 0 modified or added files are scheduled for deploy based on delta detection (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920124] 0 deleted files are scheduled for undeploy based on delta detection (filtered by undeploy allowlist) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920131] 0 files are scheduled for deploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920134] 0 files are scheduled for undeploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:56:59.920139] Deploying to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.541591] Polling messages for request id: 54 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.590788] Starting make in the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1" with 0 files to deploy, 0 files to undeploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.590817] Disabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.590823] Disabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 29ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:00.591115] Migrating libraries... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:02.604023] Migrating libraries... ok (2s 269ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:02.604054] Making... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346299] Preparing... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346328] Preparing... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346336] Preparing the make transaction... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346339] Preparing the make transaction... ok (0s 586ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346341] Calculating dependencies... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346344] Expanding... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346350] Expanding... ok (0s 33ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346352] Precompiling... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346354] Precompiling... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346360] Merging... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346361] Merging... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346364] Calculating dependencies... ok (0s 33ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346367] No make necessary (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346369] Making... ok (0s 800ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346371] Enabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346375] Enabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 22ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346380] Starting make in the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1" with 0 files to deploy, 0 files to undeploy... ok (3s 134ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346385] Deploying to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (3s 423ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346388] No default-access-role handling needed; global role "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1::access_role" will not be adapted (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346391] Unlocking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346394] Unlocking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 2ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346397] Deployment to container SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1 done [Deployment ID: none]. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346415] Deployment ended at 2026-06-01 14:57:03 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.346873] (6s 45ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360300] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360330] npm notice New minor version of npm available! 11.6.2 -> 11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360334] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360336] npm notice To update run: npm install -g npm@11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.360339] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.434708] Exit status 0 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.656413] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 stopping instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:03.656445] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 destroying container for instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T14:57:06.504226] Cell d1cc041a-d5a1-41d6-b9f6-6cda736ce3f0 successfully destroyed container for instance d3c511e9-4f95-46e3-bee9-65b665fd28a1 (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:00:54.620483] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:00:54.716992] Updating process: "web" (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:02.106912] Uploading app package for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:02.294546] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:12.092666] Creating build for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:12.548854] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:12.597872] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:12.597954] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:13.374696] Security group rules were updated (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:13.681686] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.150216] Downloading app package... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.150500] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.272440] Downloaded build artifacts cache (226B) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.652071] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.787753] -----> Nodejs Buildpack version 1.8.44 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.893355] -----> Bootstrapping python (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.893478] -----> Installing python 3.11.14 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:14.893543] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/b5e0345ae0ae1932e7d56fffaa49a487/python_3.11.14_linux_x64_cflinuxfs4_66f53248.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287434] -----> Installing binaries (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287655] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287720] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287767] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.287812] -----> Installing node 24.13.0 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:19.288167] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/2f5692219fecc3eee6e6d507a6bfe7b9/node_24.13.0_linux_x64_cflinuxfs4_a816dee1.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:21.990434] Using default npm version: 11.6.2 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:21.990460] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:21.990674] Copy [/tmp/buildpacks/978cee5ec9c58000/dependencies/e3a39aedd1236924d69cc2d0637a8ed2/yarn_1.22.22_linux_noarch_any-stack_4911d0a6.tgz] (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.408220] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.408252] -----> Creating runtime environment (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410427] NODE_ENV=production (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410458] NODE_HOME=/tmp/contents3027248653/deps/0/node (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410874] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410892] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410895] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410900] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410903] -----> Building dependencies (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410909] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:22.410966] Rebuilding any native modules (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.003315] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.078401] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.578651] up to date in 408ms (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.579128] 4 packages are looking for funding (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:23.579266] run `npm fund` for details (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:24.326476] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.485425] Exit status 0 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.485484] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.485527] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.485568] Uploading droplet... (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:33.520425] Uploaded build artifacts cache (226B) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:34.154131] Creating droplet for app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:36.219888] Uploaded droplet (58.4M) (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:36.243443] Uploading complete (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:36.897732] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:36.897772] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:37.031274] Staging complete for build 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:39.840464] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 76a6c299-6145-474d-a88c-8efa4eadae66 (STDOUT, STG)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:42.059934] Updated app with guid 7442b230-317f-4bf9-aa65-758ea42d5486 ({:droplet_guid=>"4b579900-aa23-46ac-a0b4-4d84a98d1dfa"}) (STDOUT, API)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:42.837964] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance 59298210-961d-4c0d-b6d1-c490a9ee4ff3 (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:43.733879] Security group rules were updated (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:43.835048] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance 59298210-961d-4c0d-b6d1-c490a9ee4ff3 (STDOUT, CELL)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:48.820142] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.035127] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.538429] > start (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.538457] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718212] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718447] { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718463] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718467] { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718471] "name": "Sepur_tours_management-db", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718474] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718477] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718480] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718489] "schema": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718495] "database_id": "095b0e46-c7c0-4299-a9bb-609a43e856cc", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718498] "user": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1_ALPIHNIAAEHQUCLBURPIHUXHO_RT", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718503] "hdi_user": "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1_ALPIHNIAAEHQUCLBURPIHUXHO_DT" (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718505] }, (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718508] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718510] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718515] "database", (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718517] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718519] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718521] } (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718523] ] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:49.718526] } (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.183324] @sap/hdi-deploy, version 5.6.1 (mode default), server version 4.00.000.00.1778573239 (4.0.0.0), cloud version 2026.2.14, node version 24.13.0, HDI version 1016, container API version 1007 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.183351] Deployment started at 2026-06-01 15:01:50 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.183358] Using hdb@2.27.1 for connection (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.203090] No ignore file at /home/vcap/app/.hdiignore. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.203461] Collecting files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.207627] Collecting files... ok (0s 4ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.207678] 2 directories collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.207761] 20 files collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.207808] 0 reusable modules collected (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.207919] Target service: Sepur_tours_management-db (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.382449] Previous build with request ID 54 finished at 2026-06-01T14:57:03.303 with status Rolled back and message: Starting make in the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1" with 0 files to deploy, 0 files to undeploy... ok. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.382562] Processing revoke files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.382766] Processing revoke files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.382922] Processing grants files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.383364] Processing grants files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.386141] Preprocessing files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.386361] Preprocessing files... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.386468] Connecting to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.459248] Connecting to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 73ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.459363] Locking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.602889] Locking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 143ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.602917] Synchronizing files with the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:50.848323] Deleting files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.003387] Deleting files... ok (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.003412] Writing files... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.003533] Writing 2 items (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.184941] Writing files... ok (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.184972] Synchronizing files with the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 582ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.185299] added files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.185315] modified files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.185318] deleted files: [] (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.185403] 0 modified or added files are scheduled for deploy based on delta detection (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.185597] 0 deleted files are scheduled for undeploy based on delta detection (filtered by undeploy allowlist) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.185662] 0 files are scheduled for deploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.185671] 0 files are scheduled for undeploy based on explicit specification (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.185714] Deploying to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498012] Starting make in the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1" with 0 files to deploy, 0 files to undeploy... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498123] Disabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498175] Disabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 9ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498233] Migrating libraries... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498680] Migrating libraries... ok (0s 10ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498731] Making... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498767] Preparing... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498945] Preparing... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498953] Preparing the make transaction... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498957] Preparing the make transaction... ok (0s 8ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498960] Calculating dependencies... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.498975] Expanding... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499043] Expanding... ok (0s 6ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499083] Precompiling... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499086] Precompiling... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499103] Merging... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499106] Merging... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499171] Calculating dependencies... ok (0s 6ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499174] No make necessary (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499252] Making... ok (0s 41ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499321] Enabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499370] Enabling table replication for the container schema "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 10ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499435] Starting make in the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1" with 0 files to deploy, 0 files to undeploy... ok (0s 77ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.499875] Deploying to the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 314ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.500202] No default-access-role handling needed; global role "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1::access_role" will not be adapted (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.500401] Unlocking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.500857] Unlocking the container "SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1"... ok (0s 0ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.501082] Deployment to container SEPUR_TOURS_MANAGEMENT_HDI_SEPUR_TOURS_MANAGEMENT_DB_DEPLOYER_1 done [Deployment ID: none]. (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.501643] Deployment ended at 2026-06-01 15:01:51 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.502032] (1s 919ms) (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.516803] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.516833] npm notice New minor version of npm available! 11.6.2 -> 11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.516839] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.516842] npm notice To update run: npm install -g npm@11.16.0 (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.516844] npm notice (STDERR, APP/TASK/deploy)#
+#2026 06 01 15:01:51.995#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7392#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:51.587527] Exit status 0 (STDOUT, APP/TASK/deploy)#
+#2026 06 01 15:02:02.023#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7399#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:52.131882] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance 59298210-961d-4c0d-b6d1-c490a9ee4ff3 (STDOUT, CELL)#
+#2026 06 01 15:02:02.023#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7399#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:52.131915] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance 59298210-961d-4c0d-b6d1-c490a9ee4ff3 (STDOUT, CELL)#
+#2026 06 01 15:02:02.023#Z#DEBUG#a4f32179-5dca-11f1-b092-eeee0a8f8f6f.Sepur_tours_management-db-deployer#flowable-async-job-executor-thread-7399#
+[PollExecuteTaskStatusExecution] 7442b230-317f-4bf9-aa65-758ea42d5486 [2026-06-01T15:01:55.383040] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance 59298210-961d-4c0d-b6d1-c490a9ee4ff3 (STDOUT, CELL)#

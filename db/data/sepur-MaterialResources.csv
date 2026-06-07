@@ -1,0 +1,6 @@
+ID,equipmentCode,name,category_ID,status
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeee1,EQP-001,Camion Benne Casablanca 01,cccccccc-cccc-cccc-cccc-ccccccccccc3,AVAILABLE
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeee2,EQP-002,Camion Benne Rabat 02,cccccccc-cccc-cccc-cccc-ccccccccccc3,RESERVED
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeee3,EQP-003,Benne Mobile 12m3,cccccccc-cccc-cccc-cccc-ccccccccccc4,AVAILABLE
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeee4,EQP-004,Compacteur Industriel 20m3,cccccccc-cccc-cccc-cccc-ccccccccccc5,UNAVAILABLE
+eeeeeeee-eeee-eeee-eeee-eeeeeeeeeee5,EQP-005,Camion Benne Marrakech 03,cccccccc-cccc-cccc-cccc-ccccccccccc3,AVAILABLE

@@ -1,0 +1,6 @@
+ID,name,type,description
+cccccccc-cccc-cccc-cccc-ccccccccccc1,Chauffeur,HUMAN,Personnel chargé de la conduite des véhicules de collecte
+cccccccc-cccc-cccc-cccc-ccccccccccc2,Agent de collecte,HUMAN,Personnel chargé de la collecte sur terrain
+cccccccc-cccc-cccc-cccc-ccccccccccc3,Camion benne,MATERIAL,Véhicule utilisé pour la collecte des déchets
+cccccccc-cccc-cccc-cccc-ccccccccccc4,Benne mobile,MATERIAL,Équipement mobile destiné au stockage temporaire
+cccccccc-cccc-cccc-cccc-ccccccccccc5,Compacteur,MATERIAL,Équipement utilisé pour compacter les déchets

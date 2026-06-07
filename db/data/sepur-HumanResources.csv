@@ -1,0 +1,6 @@
+ID,employeeCode,fullName,category_ID,status
+dddddddd-dddd-dddd-dddd-ddddddddddd1,EMP-001,Karim Alaoui,cccccccc-cccc-cccc-cccc-ccccccccccc1,AVAILABLE
+dddddddd-dddd-dddd-dddd-ddddddddddd2,EMP-002,Hicham Berrada,cccccccc-cccc-cccc-cccc-ccccccccccc1,RESERVED
+dddddddd-dddd-dddd-dddd-ddddddddddd3,EMP-003,Samir El Idrissi,cccccccc-cccc-cccc-cccc-ccccccccccc2,AVAILABLE
+dddddddd-dddd-dddd-dddd-ddddddddddd4,EMP-004,Yassine Tazi,cccccccc-cccc-cccc-cccc-ccccccccccc2,UNAVAILABLE
+dddddddd-dddd-dddd-dddd-ddddddddddd5,EMP-005,Omar Radi,cccccccc-cccc-cccc-cccc-ccccccccccc2,AVAILABLE

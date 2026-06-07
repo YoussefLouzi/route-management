@@ -1,0 +1,6 @@
+ID,registrationNumber,type,capacity,status,available
+ffffffff-ffff-ffff-ffff-fffffffffff1,12345-A-6,Camion benne,12000,AVAILABLE,true
+ffffffff-ffff-ffff-ffff-fffffffffff2,23456-B-6,Camion compacteur,18000,AVAILABLE,true
+ffffffff-ffff-ffff-ffff-fffffffffff3,34567-C-6,Camion léger,5000,RESERVED,false
+ffffffff-ffff-ffff-ffff-fffffffffff4,45678-D-6,Camion benne,14000,MAINTENANCE,false
+ffffffff-ffff-ffff-ffff-fffffffffff5,56789-E-6,Camion compacteur,20000,AVAILABLE,true

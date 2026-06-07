@@ -1,0 +1,6 @@
+ID,roadmapNumber,client_ID,month,year,status,integrationStatus,sapSalesOrder,integrationDate,integrationMessage
+15151515-1515-1515-1515-151515151511,RM-2026-001,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa1,3,2026,CREATED,PENDING,,,
+15151515-1515-1515-1515-151515151512,RM-2026-002,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa2,3,2026,VALIDATED,INTEGRATED,5000000010,2026-03-06T10:30:00Z,Commande SAP créée avec succès
+15151515-1515-1515-1515-151515151513,RM-2026-003,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa3,3,2026,COMPLETED,INTEGRATED,5000000011,2026-03-07T11:45:00Z,Feuille de route intégrée dans SAP S/4HANA
+15151515-1515-1515-1515-151515151514,RM-2026-004,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa4,3,2026,CANCELLED,FAILED,,2026-03-08T09:15:00Z,Erreur lors de l’intégration CPI
+15151515-1515-1515-1515-151515151515,RM-2026-005,aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaa5,3,2026,CREATED,PENDING,,,
